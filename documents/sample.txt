@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG) improves LLM accuracy by retrieving documents.
+However, RAG can hallucinate when retrieved documents are irrelevant.
+Corrective RAG fixes this by checking relevance and rewriting queries.
